@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fffbf2;
+  --foreground: #022c22;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-montserrat), sans-serif;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-cormorant), serif;
+}
+
+.wellness-card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+}
+
+.champagne-text {
+  background: linear-gradient(135deg, #d4af37 0%, #b38f26 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
